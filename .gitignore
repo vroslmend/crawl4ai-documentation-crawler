@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# crawl output
+extracted_docs/
+motion_docs/
+motion_crawler/motion_docs/
